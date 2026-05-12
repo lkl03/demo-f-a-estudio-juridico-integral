@@ -1,2 +1,7 @@
-# demo-f-a-estudio-juridico-integral
-Demo web para F &amp; A Estudio Juridico Integral — diseñada por eterlab.
+# F & A Estudio Juridico Integral
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
